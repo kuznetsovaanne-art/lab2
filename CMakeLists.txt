@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.10)
+Project(calculating)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED True)
+add_library(calculator STATIC lab2.cpp)
+add_executable(calculating main.cpp)
+target_link_libraries(calculating PRIVATE calculator)
